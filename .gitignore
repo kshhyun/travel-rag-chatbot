@@ -1,0 +1,12 @@
+# 비밀 정보 (절대 커밋 금지)
+.env
+.streamlit/secrets.toml
+
+# 가상환경 / 캐시
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# 벡터 DB 는 앱 첫 실행 시 data/chunks.jsonl 로 자동 생성되므로 커밋하지 않음
+chroma_db/

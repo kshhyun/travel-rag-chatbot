@@ -1,0 +1,12 @@
+# Streamlit Community Cloud 배포용 (로컬 Python 3.11 에서 테스트한 버전)
+# torch 는 GPU 가 없는 클라우드용 CPU 버전을 받도록 PyTorch CPU 인덱스를 추가 (용량 약 2GB -> 200MB)
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.16.0
+transformers==5.27.1
+chromadb==1.5.9
+streamlit==1.68.0
+openai==3.74.1
+python-dotenv==1.2.4
+pypdf==7.4.2
+# Streamlit Cloud(리눅스)의 오래된 sqlite3 문제 대비 (macOS/Windows 에서는 설치하지 않음)
+pysqlite3-binary; sys_platform == "linux"
