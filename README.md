@@ -3,8 +3,8 @@
 해외여행 후 한국에 입국할 때 가져오는 물품(면세 한도, 술·담배·향수, 농축산물, 의약품, 전자제품, 외화 등)에 대해
 **관세청 공식 자료를 근거로 답하는 RAG 챗봇**입니다.
 
-- 서비스 URL: `https://<배포 후 주소>.streamlit.app`
-- 데이터: 관세청 「알아두면 유익한 여행자 휴대품 통관 길라잡이」(2025.03.21, PDF 26쪽, FAQ 26개)
+- 서비스 URL: `https://travel-rag-chatbot.streamlit.app`
+- 데이터: [관세청 「알아두면 유익한 여행자 휴대품 통관 길라잡이」](https://www.customs.go.kr/kcs/cm/cntnts/cntntsView.do?cntntsId=829&mi=2842#none)(2025.03.21, PDF 26쪽, FAQ 26개)
 
 ## RAG 파이프라인
 
